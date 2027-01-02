@@ -9,7 +9,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest==9.1.1", "pytest-qt==4.5.0", "pyinstaller==6.22.2"]
+dev = ["pytest==9.2.0", "pytest-qt==4.5.0", "pyinstaller==6.22.2"]
 lint = ["mypy==2.3.1", "PySide6-stubs==6.7.3.0", "ruff==0.16.8"]
 
 [tool.uv]
