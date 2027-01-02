@@ -19,7 +19,7 @@ jobs:
           python-version: "3.14"
       # uv.lock pins every dependency, so the released app is built from known versions. Lint tools stay out.
       - run: uv sync --frozen --no-group lint
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
         with:
           package_json_file: frontend/package.json
       - run: pnpm install --frozen-lockfile
